@@ -32,18 +32,20 @@
 
 | Yêu cầu | Kết quả máy in | Nhóm có đồng ý không | Nếu không, nhóm sửa gì trong ma trận |
 |---|---|---|---|
-| Y01 | … | … | … |
-| Y02 | … | … | … |
-| Y03 | … | … | … |
-| Y04 | … | … | … |
-| Y05 | … | … | … |
-| Y06 | … | … | … |
-| Y07 | … | … | … |
-| Y08 | … | … | … |
-| Y09 | … | … | … |
-| Y10 | … | … | … |
+| Y01 | CẤP | Có | — |
+| Y02 | TỪ CHỐI | Có | — |
+| Y03 | CẤP MỘT PHẦN | Có | — |
+| Y04 | CẤP MỘT PHẦN | Có | — |
+| Y05 | TỪ CHỐI | Có | — |
+| Y06 | TỪ CHỐI | Có | — |
+| Y07 | CẤP | Có | — |
+| Y08 | TỪ CHỐI | Có | — |
+| Y09 | TỪ CHỐI | Có | — |
+| Y10 | CẤP | Có | — |
 
-- Một chỗ cần tách nhiệm vụ (segregation of duties) trong CaseCo: …
+- Trong CaseCo, nhân viên vận hành yêu cầu mở hồ sơ eKYC, Trưởng khối Vận hành phê duyệt quyền xem ảnh căn cước theo ticket và DPO kiểm tra nhật ký truy cập.
+
+Phân loại và ma trận do Codex (gpt-6.2-sol) soạn; nhóm cần kiểm lại trước khi giữ
 
 ## Chặng 4 · Lịch lưu giữ
 

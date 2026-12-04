@@ -1,21 +1,21 @@
 bang,cot,lop,dlcn,can_cu,owner
-hanh_khach,ho_ten,,,,
-hanh_khach,so_dien_thoai,,,,
-hanh_khach,email,,,,
-hanh_khach,ngay_sinh,,,,
-hanh_khach,dong_y_tiep_thi,,,,
-chuyen_di,diem_don_vi_do_kinh_do,,,,
-chuyen_di,lich_su_chuyen,,,,
-chuyen_di,gia_cuoc_vnd,,,,
-thanh_toan,so_the_token,,,,
-thanh_toan,so_the_4_so_cuoi,,,,
-tai_xe,so_cccd,,,,
-tai_xe,anh_cccd,,,,
-tai_xe,anh_khuon_mat,,,,
-tai_xe,bien_so_xe,,,,
-tai_xe,so_tai_khoan_ngan_hang,,,,
-tai_xe,khai_bao_suc_khoe,,,,
-tai_xe,diem_danh_gia,,,,
-ho_tro,noi_dung_chat,,,,
-bao_cao,doanh_thu_theo_kenh_tuan,,,,
-cong_ty,bang_gia_cong_bo,,,,
+hanh_khach,ho_ten,MAT,co_ban,"ND 356/2025/NĐ-CP, khoản 1 Điều 3",Trưởng khối Chăm sóc khách hàng
+hanh_khach,so_dien_thoai,MAT,co_ban,"ND 356/2025/NĐ-CP, khoản 7 Điều 3",Trưởng khối Chăm sóc khách hàng
+hanh_khach,email,MAT,co_ban,"ND 356/2025/NĐ-CP, khoản 11 Điều 3",Trưởng khối Tài chính
+hanh_khach,ngay_sinh,MAT,co_ban,"ND 356/2025/NĐ-CP, khoản 2 Điều 3",Trưởng khối Chăm sóc khách hàng
+hanh_khach,dong_y_tiep_thi,MAT,co_ban,"ND 356/2025/NĐ-CP, khoản 11 Điều 3",Trưởng khối Marketing
+chuyen_di,diem_don_vi_do_kinh_do,HAN_CHE,nhay_cam,"ND 356/2025/NĐ-CP, khoản 1 Điều 4, điểm h",Trưởng khối Vận hành
+chuyen_di,lich_su_chuyen,HAN_CHE,co_ban,"ND 356/2025/NĐ-CP, khoản 11 Điều 3 — chờ Pháp chế xác nhận: Danh sách mã chuyến theo từng hành khách có thuộc điểm l khoản 1 Điều 4 khi dùng để theo dõi hành vi đặt chuyến qua ứng dụng không?",Chủ tịch hội đồng dữ liệu
+chuyen_di,gia_cuoc_vnd,NOI_BO,co_ban,"ND 356/2025/NĐ-CP, khoản 11 Điều 3",Trưởng khối Tài chính
+thanh_toan,so_the_token,HAN_CHE,nhay_cam,"ND 356/2025/NĐ-CP, khoản 1 Điều 4, điểm k — chờ Pháp chế xác nhận: Token do cổng thanh toán cấp và gắn với khách hàng có thuộc thông tin thẻ ngân hàng khi chỉ cổng có thể ánh xạ token về số thẻ không?",Trưởng khối Tài chính
+thanh_toan,so_the_4_so_cuoi,HAN_CHE,nhay_cam,"ND 356/2025/NĐ-CP, khoản 1 Điều 4, điểm k — chờ Pháp chế xác nhận: Bốn số cuối gắn với hồ sơ thanh toán của khách có thuộc thông tin thẻ ngân hàng theo điểm này không?",Trưởng khối Tài chính
+tai_xe,so_cccd,HAN_CHE,co_ban,"ND 356/2025/NĐ-CP, khoản 7 Điều 3",Trưởng khối Vận hành
+tai_xe,anh_cccd,HAN_CHE,nhay_cam,"ND 356/2025/NĐ-CP, khoản 1 Điều 4, điểm i",Trưởng khối Vận hành
+tai_xe,anh_khuon_mat,HAN_CHE,nhay_cam,"ND 356/2025/NĐ-CP, khoản 1 Điều 4, điểm đ",Trưởng khối Vận hành
+tai_xe,bien_so_xe,MAT,co_ban,"ND 356/2025/NĐ-CP, khoản 7 Điều 3",Trưởng khối Vận hành
+tai_xe,so_tai_khoan_ngan_hang,HAN_CHE,nhay_cam,"ND 356/2025/NĐ-CP, khoản 1 Điều 4, điểm k — chờ Pháp chế xác nhận: Số tài khoản nhận thu nhập do CaseCo lưu có thuộc điểm k khi đứng riêng, không kèm thông tin đăng nhập hoặc lịch sử giao dịch không?",Trưởng khối Tài chính
+tai_xe,khai_bao_suc_khoe,HAN_CHE,nhay_cam,"ND 356/2025/NĐ-CP, khoản 1 Điều 4, điểm d",Trưởng khối Vận hành
+tai_xe,diem_danh_gia,MAT,co_ban,"ND 356/2025/NĐ-CP, khoản 11 Điều 3",Trưởng khối Vận hành
+ho_tro,noi_dung_chat,HAN_CHE,nhay_cam,"ND 356/2025/NĐ-CP, khoản 1 Điều 4, điểm c — chờ Pháp chế xác nhận: CaseCo nên nhận diện và tách phần nội dung tiết lộ đời sống riêng tư hoặc bí mật cá nhân khỏi các tin nhắn hỗ trợ thông thường theo tiêu chí nào?",Trưởng khối Chăm sóc khách hàng
+bao_cao,doanh_thu_theo_kenh_tuan,NOI_BO,khong,,Trưởng khối Tài chính
+cong_ty,bang_gia_cong_bo,CONG_KHAI,khong,,Trưởng khối Tài chính

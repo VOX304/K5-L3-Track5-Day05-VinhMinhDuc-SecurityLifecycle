@@ -10,8 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | VOX304 | | | |
+| 2 | dpduc313 | | | |
+| 3 | vinhnk2753-blip | | | |
 
 ## Vai trong ba chu trình và Lab 5
 
