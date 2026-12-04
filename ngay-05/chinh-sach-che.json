@@ -1,5 +1,11 @@
 {
-  "_ghi_chu": "Toán tử che cho từng loại: giu | xoa | thay | thay:<NHÃN> | che:<n> (giữ n ký tự cuối) | token (mã thay thế ổn định, nối bảng được). Chọn theo người nhận bản đã che: tổng đài viên, nhà khoa học dữ liệu, hay trợ lý AI. Ghi lý do vào ngay-05/lab-5.md.",
+  "_ghi_chu": "Chính sách che bản chat hỗ trợ giao cho Nhà khoa học dữ liệu và nhóm phân tích chất lượng dịch vụ. Đồng bộ với ma-tran-truy-cap.csv (nha_khoa_hoc_du_lieu x MAT = TOKEN): chỉ dùng token cho SDT để nối bảng theo khách; xóa hoàn toàn CCCD và STK; che:4 cho THE để đối chiếu giao dịch trùng; thay nhãn cho EMAIL, BIEN_SO, HO_TEN, DIA_CHI.",
   "EMAIL": "thay:<EMAIL>",
-  "SDT": "thay:<SDT>"
+  "SDT": "token",
+  "CCCD": "xoa",
+  "BIEN_SO": "thay:<BIEN_SO>",
+  "STK": "xoa",
+  "THE": "che:4",
+  "HO_TEN": "thay:<HO_TEN>",
+  "DIA_CHI": "thay:<DIA_CHI>"
 }
