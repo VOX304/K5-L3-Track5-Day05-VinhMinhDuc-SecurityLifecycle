@@ -43,9 +43,9 @@
 | Y09 | TỪ CHỐI | Có | — |
 | Y10 | CẤP | Có | — |
 
-- Trong CaseCo, nhân viên vận hành yêu cầu mở hồ sơ eKYC, Trưởng khối Vận hành phê duyệt quyền xem ảnh căn cước theo ticket và DPO kiểm tra nhật ký truy cập.
+- Một chỗ cần tách nhiệm vụ (segregation of duties) trong CaseCo: Trong CaseCo, nhân viên vận hành yêu cầu mở hồ sơ eKYC, Trưởng khối Vận hành phê duyệt quyền xem ảnh căn cước theo ticket và DPO kiểm tra nhật ký truy cập.
 
-Phân loại và ma trận do Codex (gpt-6.2-sol) soạn; nhóm cần kiểm lại trước khi giữ
+- Phân loại, căn cứ pháp lý và ma trận do Codex (gpt-6.2-sol) soạn; Antigravity kiểm độc lập, đối chiếu căn cứ với bản gốc NĐ 356/2025; nhóm duyệt lại trước khi nộp.
 
 ## Chặng 4 · Lịch lưu giữ
 
